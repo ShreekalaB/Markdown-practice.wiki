@@ -12,9 +12,10 @@ S.NO | Name | Batch| Grade | Status|
 |---|---|---|---|---|
 1| Prativa | 71| A |
 
-[Image]((https://github.com/ShreekalaB/Markdown-practice))
 
+![](https://github.com/ShreekalaB/Markdown-practice/blob/main/Xiao%20wallpaper.png)
 
+[Email](shreekala.b@gmail.com)
 
 
 Webpage: [ECT](https://sites.google.com/sixpl.com/cwc/)
