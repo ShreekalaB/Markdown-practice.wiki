@@ -8,5 +8,10 @@
 
 S.NO | Name | Batch| Grade | Status|
 |---|---|---|---|---|
+1| Prativa | 71| A |
 
-1| Prativa | 71|A|
+
+Creating an email address 
+
+
+Webpage: [ECT](https://sites.google.com/sixpl.com/cwc/)
