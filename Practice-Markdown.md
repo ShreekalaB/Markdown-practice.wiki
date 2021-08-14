@@ -15,7 +15,6 @@ S.NO | Name | Batch| Grade | Status|
 
 ![](https://github.com/ShreekalaB/Markdown-practice/blob/main/Xiao%20wallpaper.png)
 
-[Email](shreekala.b@gmail.com)
-
+Email: [(mailto:email address)](shreekala.b@gmail.com)
 
 Webpage: [ECT](https://sites.google.com/sixpl.com/cwc/)
