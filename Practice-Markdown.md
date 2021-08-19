@@ -9,7 +9,7 @@
 
 ## Table
 
-S.NO | Name | Batch| Grade | Status|
+S.NO | Name | Batch| Grade | Status
 |---|---|---|---|---|
 1| Prativa | 71| A |
 
