@@ -11,7 +11,7 @@
 
 S.NO | Name | Batch| Grade | Status
 |---|---|---|---|---|
-1| Prativa | 71| A |
+1| Shreekala | 71| A |
 
 
 ![](https://github.com/ShreekalaB/Markdown-practice/blob/main/Xiao%20wallpaper.png)
