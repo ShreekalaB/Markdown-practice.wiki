@@ -1,17 +1,22 @@
-#Table of content 
-[My topic title](#My topic title)
-
-# Header
+# Markdown Practice
 
 
-* Table
-* Index
 
-## Table
+This section has
 
-S.NO | Name | Batch| Grade | Status
+* Creating a Table
+* Uploading an Image
+* Creating a Link
+* Adding a Table of Contents
+
+## Create a Table
+
+Enrolment ID | Student's Name | Batch | Marks | Grade
 |---|---|---|---|---|
-1| Shreekala | 71| A |
+1| Shreekala | 71| 70 | A |
+2| Prativa | 71 | 85 | A |
+
+## Uploading an Image
 
 
 ![](https://github.com/ShreekalaB/Markdown-practice/blob/main/Xiao%20wallpaper.png)
