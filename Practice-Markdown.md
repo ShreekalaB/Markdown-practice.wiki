@@ -17,10 +17,10 @@ Enrolment ID | Student's Name | Batch | Marks | Grade
 2| Prativa | 71 | 85 | A |
 
 ## Uploading an Image
+![Uploading image](https://github.com/ShreekalaB/Markdown-practice/blob/main/Uploading%20an%20image.png)
 
-
-![](https://github.com/ShreekalaB/Markdown-practice/blob/main/Xiao%20wallpaper.png)
+## Creating a Link
 
 Email: [(mailto:shreekala.b@gmail.com)]
 
-Webpage: [ECT](https://sites.google.com/sixpl.com/cwc/)
+Click the link to know more: [Content Writing Course](https://ect.co.in/courses/)
