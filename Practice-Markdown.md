@@ -21,6 +21,6 @@ Enrolment ID | Student's Name | Batch | Marks | Grade
 
 ## Creating a Link
 
-Click the link to know more: [Content Writing Course](https://ect.co.in/courses/)
+[Content Writing Course](https://ect.co.in/courses/)
 
-[Contact me](mailto:shreekala.b@gmail.com)
+[Click here to contact me](mailto:shreekala.b@gmail.com)
