@@ -1,4 +1,15 @@
-# Markdown Practice
+Table of Content
+
+[Markdown Syntax Practice](#Markdown-Syntax-Practice)
+
+[Creating a Table](#Creating-a-Table)
+
+[Uploading an Image](#Uploading-an-Image)
+
+[Creating a Link](#Creating-a-Link)
+
+
+# Markdown Syntax Practice
 
 
 
