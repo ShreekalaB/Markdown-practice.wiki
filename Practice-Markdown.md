@@ -1,4 +1,4 @@
-Table of Content
+# Table of Content
 
 [Markdown Syntax Practice](#Markdown-Syntax-Practice)
 
